@@ -9,27 +9,43 @@ import ManageCategories from './ManageCategories.jsx'
 import SignUp from './Signup.jsx'
 import AfterLoginWrapper from './AfterLoginWrapper.jsx'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'; 
+import BeforeLogin from './BeforeLogin.jsx'
 
 
 let router = createBrowserRouter(
   [
     {
-      path:"/",
+      path:"/al",
       element:<AfterLoginWrapper />,
       children: [
         {
-          path: "/expenses",
+          path: "expenses",
           element: <Expense />
         },
         {
-        path: "/profile", // Route to Profile
+        path: "profile", // Route to Profile
         element: <Profile />
       },
        {
-        path: "/categories", // Route to Categories
+        path: "categories", // Route to Categories
         element: <ManageCategories />
       }
 
+      ]
+    },
+
+    {
+      path:"/",
+      element:<BeforeLogin />,
+      children: [
+        {
+          path: "/Login",
+          element: <Login />
+        },
+        {
+        path: "/Signup", 
+        element: <SignUp />
+      }
       ]
     }
   ]

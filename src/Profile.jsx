@@ -41,10 +41,7 @@ export default function Profile() {
     console.log('Updated Email:', email);
     console.log('Updated Password:', password);
 
-    // Optionally, you can reset the form fields here after submission:
-    // setName('');
-    // setEmail('');
-    // setPassword('');
+   
   };
 
   return (
